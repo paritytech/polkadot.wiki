@@ -7,4 +7,4 @@ Live networks should always have a client release accompanying a runtime upgrade
 | Runtime version | Commit hash |
 | --------------- | ----------- |
 | v50 | 4b86755c3498a5336e32db20b2b65a50dc5a4cf4 |
-| v51 | https://github.com/paritytech/polkadot/pull/2914 (will be filed out once merged) |
+| v51 | https://github.com/paritytech/polkadot/pull/2914 (commit hash will be updated out once merged) |
